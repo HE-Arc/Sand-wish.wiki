@@ -30,7 +30,7 @@ Un utilisateur peut se créer un compte et ajouter des whishlists. Chacune d'ent
 ## Fonctionnalités visées
 Un utilisateur peut rechercher une autre personne grâce à son pseudonyme. Il peut ainsi accéder au profil et aux wishlists de cet utilisateur. Il peut alors participer partiellement (ou entièrement) à l'un de ses cadeaux.
 Le propriétaire de la wishlist ne peut pas voir l'avancement des contributions afin de conserver l'effet de surprise.
-Un cadeau dont le prix est atteint est affiché différemment et les contributions sont bloquées.
+Un cadeau dont le prix est atteint est affiché différemment et un bouton permettant d'afficher les contributeurs remplace le bouton permettant de contribuer au cadeau.
 Une contribution doit toujours être supérieure à 1.- et peut être modifiée par le contributeur.
 
 ## Fonctionnalités supplémentaires
