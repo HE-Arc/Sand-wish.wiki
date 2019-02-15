@@ -30,7 +30,7 @@ Un utilisateur peut se créer un compte et ajouter des whishlists. Chacune d'ent
 ## Fonctionnalités visées
 Un utilisateur peut rechercher une autre personne grâce à son pseudonyme. Il peut ainsi accéder au profil et aux wishlists de cet utilisateur. Il peut alors participer partiellement (ou entièrement) à l'un de ses cadeaux.
 Le propriétaire de la wishlist ne peut pas voir l'avancement des contributions afin de conserver l'effet de surprise.
-Un cadeau dont le prix est atteint est tracé de la liste et les contributions sont bloquées.
+Un cadeau dont le prix est atteint est affiché différemment et les contributions sont bloquées.
 
 ## Fonctionnalités supplémentaires
 Lors de l'ajout d'un cadeau à sa wishlist, un utilisateur peut entrer un lien vers le cadeau en question sur le site d'Amazon, et les informations du cadeau sont automatiquement lu et entrer dans le formulaire. 
