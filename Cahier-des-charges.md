@@ -2,7 +2,7 @@
 - Django 2.1.7
 - SQLite3 3.27.1
 - Serveur de déploiement (à définir)
-- [Repository Github](https://github.com/HE-Arc/Sand-wish)
+- Repository Github
 
 ## Introduction
 Le principe est de permettre aux utilisateurs de créer une wishlist partagée pour que les personnes intéressées puisse trouver des idées ou s'organiser pour des cadeaux dans le cadre d'un anniversaire, mariage etc... Les utilisateurs peuvent s'enregistrer sur le site pour contribuer (partiellement ou entièrement) à un cadeau d'une wishlist.
