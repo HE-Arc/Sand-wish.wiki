@@ -2,8 +2,8 @@ Bienvenue sur le wiki de Sand'wish !
 
 * Membres de l'équipe :
     * [Chacun Guillaume](https://github.com/ChacunGu)
-    * [Herbelin Ludovic](https://github.com/Naralas)
-    * [Wohlfahrt Alexander](https://github.com/SpicyPaper)
+    * [Vorpe Fabien](https://github.com/fabienvorpe)
+    * [Graells Noah](https://github.com/noahgraells)
 
 * Documents :
     * [Cahier des charges](Cahier-des-charges)
