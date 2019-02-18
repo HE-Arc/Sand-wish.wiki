@@ -1,4 +1,5 @@
 ## Ressources
+- Python 3.7.0
 - Django 2.1.7
 - SQLite3 3.27.1
 - Serveur de déploiement (à définir)
